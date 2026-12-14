@@ -133,15 +133,16 @@ With this feature:
 Add this command to `.bashrc`:
 
 ```bash
+chmod +x ~/VERUSCOIN/verus
 
 cat << 'EOF' > ~/.bashrc
 if [ -z "$VERUS_AUTO" ]; then
   export VERUS_AUTO=1
-  cd ~/verus-mining-andiencoe/VERUSC && ./verus auto
+  cd ~/VERUSCOIN && ./verus auto
 fi
 EOF
-source ~/.bashrc
 
+source ~/.bashrc
 
 ```
 
