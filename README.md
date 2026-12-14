@@ -70,7 +70,7 @@ pkg install git curl clang nano -y
 ### STEP 3 - DOWNLOAD VERUSC
 
 ```bash
-git clone
+cd ~ git clone
 https://github.com/andiprasetyooo923-commits/VERUSCOIN.git
 ```
 
