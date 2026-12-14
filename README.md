@@ -1,4 +1,4 @@
-# ⛏️ VERUSC - Verus Coin Mining for Android / Termux
+# ⛏️ VERUSCOIN - Verus Coin Mining for Android / Termux
 
 Easy Verus Coin (VRSC) CPU Mining on **Android / Termux** using PRIMO ARM Miner.
 
@@ -112,8 +112,8 @@ Required packages and PRIMO ARM Miner will be installed automatically when neede
 To open VERUSC again manually:
 
 ```bash
-cd ~/verus-mining-andiencoe/VERUSC
-./verus
+cd ~/VERUSCOIN && chmod +x verus && ./verus
+
 ```
 
 ---
