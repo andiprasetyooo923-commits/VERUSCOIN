@@ -70,13 +70,14 @@ pkg install git curl clang nano -y
 ### STEP 3 - DOWNLOAD VERUSC
 
 ```bash
-git clone https://github.com/andiprasetyooo923-commits/verus-mining-andiencoe.git
+git clone
+https://github.com/andiprasetyooo923-commits/VERUSCOIN.git
 ```
 
 ### STEP 4 - OPEN VERUSC FOLDER
 
 ```bash
-cd ~/verus-mining-andiencoe/VERUSC
+cd VERUSCOIN
 ```
 
 ### STEP 5 - GIVE EXECUTE PERMISSION
