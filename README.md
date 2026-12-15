@@ -67,31 +67,30 @@ Verus Coin (VRSC) CPU Mining package for **Android / Termux**.
 
 ---
 
+## ⚡ ENABLE AUTO-RUN (OPTIONAL)
 
-### ENABLE AUTO RUNNING
+*(Complete **First-Run Setup** first before enabling Auto-Run)*
 
-Add this command to `.bashrc`:
+    chmod +x ~/VERUSCOIN/verus
 
-```bash
-chmod +x ~/VERUSCOIN/verus
+    cat << 'EOF' > ~/.bashrc
+    if [ -z "$VERUS_AUTO" ]; then
+      export VERUS_AUTO=1
+      cd ~/VERUSCOIN && ./verus auto
+    fi
+    EOF
 
-cat << 'EOF' > ~/.bashrc
-if [ -z "$VERUS_AUTO" ]; then
-  export VERUS_AUTO=1
-  cd ~/VERUSCOIN && ./verus auto
-fi
-EOF
+    source ~/.bashrc
 
-source ~/.bashrc
+*(Close Termux completely and open it again to verify).*
 
-```
+---
 
+## ❌ DISABLE AUTO-RUN
 
-### Disable Auto-Run:**
-```bash
     nano ~/.bashrc
 
-  *(Remove the auto-run lines, save, and restart Termux).*
+*(Delete the auto-run lines, save with `CTRL + X` → `Y` → `Enter`, then restart Termux).*
 
 ---
 
@@ -147,3 +146,4 @@ source ~/.bashrc
 * **VRSC Donation Wallet:** `RRDjJvaLV67QT3Aopp3w1ty8bf2Zdjf8et`
 * **Developer:** ANDI ENCOE
 * **Telegram:** https://t.me/AndiENCOE
+* 
