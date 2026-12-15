@@ -40,20 +40,28 @@ Verus Coin (VRSC) CPU Mining package for **Android / Termux**.
 
 * **Step 1 — Update Termux:**
 
-    yes | pkg update && yes | pkg upgrade -y
+```bash
+yes | pkg update && yes | pkg upgrade -y
+```
 
 * **Step 2 — Install Required Packages:**
 
-    pkg install git curl clang nano -y
+```bash
+pkg install git curl clang nano -y
+```
 
 * **Step 3 — Clone Repository & Enter Directory:**
 
-    git clone https://github.com/andiprasetyooo923-commits/VERUSCOIN.git && cd VERUSCOIN
+```bash
+git clone [https://github.com/andiprasetyooo923-commits/VERUSCOIN.git](https://github.com/andiprasetyooo923-commits/VERUSCOIN.git) && cd VERUSCOIN
+```
 
 * **Step 4 — Set Execute Permission & Launch:**
 
-    chmod +x verus
-    ./verus
+```bash
+chmod +x verus
+./verus
+```
 
 * **First-Run Setup:**
   * Complete verification & enter verification code
@@ -63,7 +71,9 @@ Verus Coin (VRSC) CPU Mining package for **Android / Termux**.
 
 ## 🚀 MANUAL RUN
 
-    cd ~/VERUSCOIN && chmod +x verus && ./verus
+```bash
+cd ~/VERUSCOIN && chmod +x verus && ./verus
+```
 
 ---
 
@@ -71,16 +81,18 @@ Verus Coin (VRSC) CPU Mining package for **Android / Termux**.
 
 *(Complete **First-Run Setup** first before enabling Auto-Run)*
 
-    chmod +x ~/VERUSCOIN/verus
+```bash
+chmod +x ~/VERUSCOIN/verus
 
-    cat << 'EOF' > ~/.bashrc
-    if [ -z "$VERUS_AUTO" ]; then
-      export VERUS_AUTO=1
-      cd ~/VERUSCOIN && ./verus auto
-    fi
-    EOF
+cat << 'EOF' > ~/.bashrc
+if [ -z "$VERUS_AUTO" ]; then
+  export VERUS_AUTO=1
+  cd ~/VERUSCOIN && ./verus auto
+fi
+EOF
 
-    source ~/.bashrc
+source ~/.bashrc
+```
 
 *(Close Termux completely and open it again to verify).*
 
@@ -88,7 +100,9 @@ Verus Coin (VRSC) CPU Mining package for **Android / Termux**.
 
 ## ❌ DISABLE AUTO-RUN
 
-    nano ~/.bashrc
+```bash
+nano ~/.bashrc
+```
 
 *(Delete the auto-run lines, save with `CTRL + X` → `Y` → `Enter`, then restart Termux).*
 
@@ -96,14 +110,16 @@ Verus Coin (VRSC) CPU Mining package for **Android / Termux**.
 
 ## 🎛️ MENU OVERVIEW
 
-    1. START MINING
-    2. CHANGE WALLET + WORKER + POOL PRESET
-    3. ADD MANUAL POOL
-    4. CHANGE CPU CORES
-    5. SHOW USER INFO
-    6. VERUS PRICE (COINGECKO)
-    7. CHANGE LANGUAGE (ID / EN)
-    8. EXIT
+```bash
+1. START MINING
+2. CHANGE WALLET + WORKER + POOL PRESET
+3. ADD MANUAL POOL
+4. CHANGE CPU CORES
+5. SHOW USER INFO
+6. VERUS PRICE (COINGECKO)
+7. CHANGE LANGUAGE (ID / EN)
+8. EXIT
+```
 
 * **1:** Start mining with saved settings
 * **2:** Configure wallet, worker, and pool preset (Luckpool Asia / Vipor Asia)
@@ -131,7 +147,9 @@ Verus Coin (VRSC) CPU Mining package for **Android / Termux**.
 * **Stop Miner:** Press `CTRL + C`
 * **Restart Miner:**
 
-    cd ~/VERUSCOIN && ./verus
+```bash
+cd ~/VERUSCOIN && ./verus
+```
 
 * **Operational Checkpoints:**
   * Adjust CPU cores according to device thermal limits
@@ -146,4 +164,3 @@ Verus Coin (VRSC) CPU Mining package for **Android / Termux**.
 * **VRSC Donation Wallet:** `RRDjJvaLV67QT3Aopp3w1ty8bf2Zdjf8et`
 * **Developer:** ANDI ENCOE
 * **Telegram:** https://t.me/AndiENCOE
-* 
