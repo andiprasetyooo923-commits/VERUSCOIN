@@ -87,7 +87,7 @@ source ~/.bashrc
 ```
 
 
-###Disable Auto-Run:**
+### Disable Auto-Run:**
 ```bash
     nano ~/.bashrc
 
