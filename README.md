@@ -93,14 +93,14 @@ Verus Coin (VRSC) CPU Mining package for **Android / Termux**.
 
 ## 🎛️ MENU OVERVIEW
 
-    1. MULAI MINING
-    2. UBAH WALLET + WORKER + POOL PRESET
-    3. TAMBAH MANUAL POOL
-    4. UBAH INTI CORE CPU
-    5. TAMPIL INFO USER
-    6. HARGA VERUS (COINGECKO)
-    7. UBAH BAHASA (ID / EN)
-    8. KELUAR
+    1. START MINING
+    2. CHANGE WALLET + WORKER + POOL PRESET
+    3. ADD MANUAL POOL
+    4. CHANGE CPU CORES
+    5. SHOW USER INFO
+    6. VERUS PRICE (COINGECKO)
+    7. CHANGE LANGUAGE (ID / EN)
+    8. EXIT
 
 * **1:** Start mining with saved settings
 * **2:** Configure wallet, worker, and pool preset (Luckpool Asia / Vipor Asia)
