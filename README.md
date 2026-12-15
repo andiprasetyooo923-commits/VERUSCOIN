@@ -53,7 +53,7 @@ pkg install git curl clang nano -y
 * **Step 3 — Clone Repository & Enter Directory:**
 
 ```bash
-git clone [https://github.com/andiprasetyooo923-commits/VERUSCOIN.git](https://github.com/andiprasetyooo923-commits/VERUSCOIN.git) && cd VERUSCOIN
+git clone https://github.com/andiprasetyooo923-commits/VERUSCOIN.git && cd VERUSCOIN
 ```
 
 * **Step 4 — Set Execute Permission & Launch:**
